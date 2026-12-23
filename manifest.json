@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "740d842c-23c4-4a9d-85fc-ce9c96686877",
   "repoType": "app",
-  "name": "Aspectaris starter",
+  "name": "Aspectarus starter",
   "entrypoints": {
     "home": "index.html"
   }

@@ -1,6 +1,6 @@
-# Aspectaris repository template
+# Aspectarus repository template
 
-[Aspectaris repo structure](https://github.com/swormald/aspectaris/blob/main/docs/repo-types.md#shared-structure)
+[Aspectarus repo structure](https://github.com/swormald/aspectarus/blob/main/docs/repo-types.md#shared-structure)
 
 Create a repository from this template, give it a new UUID, and set the name,
 `repoType`, and entrypoints in `manifest.json`. Keep the UUID stable after
@@ -11,10 +11,10 @@ can instead build to `dist/`, with the manifest copied into that build.
 
 | Kind | Example |
 |---|---|
-| `project` | [Longevity Map](https://github.com/swormald/aspectaris-project-longevity-map) |
-| `db-shard` | [Longevity research sites](https://github.com/swormald/aspectaris-db-longevity-research-sites) |
-| `viewer-3d` | [Globe viewer](https://github.com/swormald/aspectaris-viewer-3d-globe) |
-| `object-3d` | [Earth assets](https://github.com/swormald/aspectaris-3d-earth) |
+| `project` | [Longevity Map](https://github.com/swormald/aspectarus-project-longevity-map) |
+| `db-shard` | [Longevity research sites](https://github.com/swormald/aspectarus-db-longevity-research-sites) |
+| `viewer-3d` | [Globe viewer](https://github.com/swormald/aspectarus-viewer-3d-globe) |
+| `object-3d` | [Earth assets](https://github.com/swormald/aspectarus-3d-earth) |
 
-Use a GitHub repo URL, Pages URL, or direct manifest URL in Aspectaris. A project
+Use a GitHub repo URL, Pages URL, or direct manifest URL in Aspectarus. A project
 pins its dependencies to commits. Viewers registered in the app render the data.
