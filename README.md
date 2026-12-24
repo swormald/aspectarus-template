@@ -20,3 +20,7 @@ samples, a viewer that shows them and an app that filters them. The
 6. Add the topic `aspectarus-repo` to your repo so the directory finds it.
 
 To try it locally, run `npx serve` in this folder and open `/app/` or `/viewer/`.
+
+## License
+
+[GPL-3.0](LICENSE). A repo that copies this code must use the same license.
