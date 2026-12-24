@@ -22,8 +22,8 @@ the types and formats.
 | `viewer-document` | [viewer-document](examples/viewer-document.manifest.json) | Code in `src/` |
 | `app` | [app](examples/app.manifest.json) | A website |
 
-The workflow publishes `site/` and the `project`, `data`, `assets` and `schemas`
-folders. If the repo has a `package-lock.json`, it runs `npm run build` and
-publishes `dist/` instead, which must include the manifest.
+The workflow publishes the whole repo, with `site/` as its home page. If the repo
+has a `package-lock.json`, it runs `npm run build` and publishes `dist/` instead,
+which must include the manifest.
 
 Open your repo's GitHub URL with **Open repo** in Aspectarus to see it.
