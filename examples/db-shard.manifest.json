@@ -1,0 +1,16 @@
+{
+  "$schema": "https://swormald.github.io/aspectarus/schema/v1/manifest.schema.json",
+  "schemaVersion": 1,
+  "id": "00000000-0000-0000-0000-000000000000",
+  "repoType": "db-shard",
+  "name": "Soil samples",
+  "entrypoints": {
+    "snapshot": "data/samples.json"
+  },
+  "provides": [
+    "your-github-name.soil-samples.v1"
+  ],
+  "schemas": {
+    "your-github-name.soil-samples.v1": "schemas/soil-samples.v1.schema.json"
+  }
+}

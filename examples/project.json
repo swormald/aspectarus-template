@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "kind": "scene",
+  "renderer": "globe-v1",
+  "viewer": {
+    "id": "294beb42-c52f-5e26-97d9-7ae4700a1ccb",
+    "repoType": "viewer-3d",
+    "revision": "16727e0920918752e2783a6d7e64a0aa5f231828",
+    "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-3d-globe/16727e0920918752e2783a6d7e64a0aa5f231828/manifest.json"
+  },
+  "model": {
+    "id": "d7cdcf7e-cd8a-5acc-a3a0-f623e392b54a",
+    "repoType": "object-3d",
+    "revision": "34edc0b80eae1e26251745836d353edc61c72f21",
+    "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-3d-earth/34edc0b80eae1e26251745836d353edc61c72f21/manifest.json",
+    "name": "Earth"
+  },
+  "shards": {
+    "institutions": {
+      "id": "4c313a31-28ab-5f57-bdfc-415df9143310",
+      "repoType": "db-shard",
+      "revision": "cf48c9e9a9dec9abac7dfb722c2bc06499037475",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-db-longevity-research-sites/cf48c9e9a9dec9abac7dfb722c2bc06499037475/manifest.json"
+    }
+  },
+  "initialCamera": {
+    "lat": 27,
+    "lng": -77,
+    "altitude": 1.75
+  }
+}
