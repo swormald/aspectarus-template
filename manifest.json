@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "740d842c-23c4-4a9d-85fc-ce9c96686877",
   "name": "Soil samples",
-  "description": "A sample repo with a db, a viewer and an app.",
+  "description": "A sample repo with a db, a viewer, an app and references.",
   "db": {
     "records": "db/records.json",
     "provides": {
@@ -20,5 +20,6 @@
   },
   "app": {
     "home": "app/index.html"
-  }
+  },
+  "references": "references.json"
 }

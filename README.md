@@ -1,18 +1,19 @@
 # Aspectarus template
 
 A small working repo for [Aspectarus](https://swormald.github.io/aspectarus/): a db of soil
-samples, a viewer that shows them and an app that filters them. The
+samples, a viewer that shows them, and an app that moves between them by following links. The
 [guide](https://github.com/swormald/aspectarus#publish-your-own-repo) explains every part.
 
 1. Click **Use this template** and create a public repo.
 2. In the new repo, open **Settings → Pages** and set **Source** to **GitHub Actions**.
-3. Keep the folders you need and delete the others, also from `manifest.json`:
+3. Keep the parts you need and delete the others, also from `manifest.json`:
 
-   | Folder | What it does |
+   | Part | What it does |
    |---|---|
    | [`db/`](db/) | Holds the records and their schema |
    | [`viewer/`](viewer/) | Shows records. `index.html` is a demo |
    | [`app/`](app/) | Combines viewers with logic that changes state |
+   | [`references.json`](references.json) | Links places, to zoom in and out, step through or swap |
 
 4. In `manifest.json`, put a new UUID in `id` (run `uuidgen`) and set `name` and `description`.
    Never change the UUID after that. Replace `your-github-name` in the format name.
@@ -20,6 +21,29 @@ samples, a viewer that shows them and an app that filters them. The
 6. Add the topic `aspectarus-repo` to your repo so the directory finds it.
 
 To try it locally, run `npx serve` in this folder and open `/app/` or `/viewer/`.
+
+## Links
+
+Each link in `references.json` goes from one place to another. `self` is this repo. To link other
+repos, name them under `uses` in `manifest.json` and use those names:
+
+```json
+{
+  "id": "vineyard-to-paper",
+  "relation": "zoomIn",
+  "from": { "dbs": ["self"], "viewer": "self", "record": "vineyard" },
+  "to": { "dbs": ["papers"], "viewer": "reader", "record": "doi:10.1038/nature08221" }
+}
+```
+
+| `relation` | Way back | Moves |
+|---|---|---|
+| `zoomIn` | `zoomOut` | Into something, and out again |
+| `next` | `previous` | One step, to another record or another db |
+| `similarTo` | `similarTo` | To a similar db, viewer or app |
+
+Write the way back as its own link. In `record`, `*` is any record, and `+1` and `-1` are the
+next and previous record in the db. The app shows a button for each link that starts where you are.
 
 ## License
 

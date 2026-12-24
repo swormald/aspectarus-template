@@ -1,2 +1,4 @@
 body { max-width: 40rem; margin: 2rem auto; padding: 0 1rem; font: 1rem/1.5 system-ui, sans-serif; color: #453724; background: #F6F5F0; }
-#samples { height: 18rem; }
+#links { display: flex; flex-wrap: wrap; gap: 0.5rem; min-height: 2.5rem; }
+#links button { padding: 0.4rem 0.7rem; border: 1px solid #3D523D; background: none; color: #3D523D; font: inherit; cursor: pointer; }
+#samples { height: 20rem; }
