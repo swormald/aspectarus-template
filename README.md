@@ -43,7 +43,7 @@ its viewer `bars`. To link other repos, name them under `uses` in `manifest.json
 | `similarTo` | `similarTo` | To a similar db, viewer or app |
 
 Write the way back as its own link. In `record`, `*` is any record, and `+1` and `-1` are the
-next and previous record in the db. Aspectarus shows a bubble for
+next and previous record in the db. Aspectarus shows a callout for
 each link that starts where you are, so your code never has to read them.
 
 ## License

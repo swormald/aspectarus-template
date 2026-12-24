@@ -1,13 +1,18 @@
-.samples { margin: 0; padding: 1rem; list-style: none; font: 1rem/1.5 system-ui, sans-serif; }
+.samples {
+  margin: 0;
+  /* Room for the callouts that lead to other places. */
+  padding: calc(1rem + var(--inset-top, 0px)) 1rem calc(1rem + var(--inset-bottom, 0px)) calc(1rem + var(--inset-left, 0px));
+  list-style: none;
+}
 .samples li + li { margin-top: 0.5rem; }
 .samples button {
   width: 100%;
   padding: 0.6rem;
-  border: 1px solid #3D523D;
-  background: linear-gradient(#93C193, #93C193) no-repeat 0 / var(--size) 100%, #FFF;
-  color: #212E21;
+  border: 1px solid var(--ink);
+  background: linear-gradient(var(--fill), var(--fill)) no-repeat 0 / var(--size) 100%, #FFF;
+  color: inherit;
   font: inherit;
   text-align: left;
   cursor: pointer;
 }
-.samples button[aria-pressed='true'] { outline: 3px solid #FA9631; }
+.samples button[aria-pressed='true'] { outline: 3px solid var(--mark); }
