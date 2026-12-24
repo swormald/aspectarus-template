@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "your-github-name.soil-samples.v1",
+  "description": "One soil sample.",
+  "type": "object",
+  "required": ["id", "name", "ph"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "name": { "type": "string", "minLength": 1 },
+    "ph": { "type": "number", "minimum": 0, "maximum": 14 }
+  }
+}

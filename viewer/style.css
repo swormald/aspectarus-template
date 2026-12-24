@@ -1,0 +1,13 @@
+.samples { margin: 0; padding: 1rem; list-style: none; font: 1rem/1.5 system-ui, sans-serif; }
+.samples li + li { margin-top: 0.5rem; }
+.samples button {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #3D523D;
+  background: linear-gradient(#93C193, #93C193) no-repeat 0 / var(--size) 100%, #FFF;
+  color: #212E21;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.samples button[aria-pressed='true'] { outline: 3px solid #FA9631; }

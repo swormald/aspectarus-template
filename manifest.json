@@ -2,9 +2,23 @@
   "$schema": "https://swormald.github.io/aspectarus/schema/v1/manifest.schema.json",
   "schemaVersion": 1,
   "id": "740d842c-23c4-4a9d-85fc-ce9c96686877",
-  "repoType": "app",
-  "name": "Aspectarus starter",
-  "entrypoints": {
-    "home": "index.html"
+  "name": "Soil samples",
+  "description": "A sample repo with a db, a viewer and an app.",
+  "db": {
+    "records": "db/records.json",
+    "provides": {
+      "your-github-name.soil-samples.v1": "db/schemas/soil-samples.v1.schema.json"
+    }
+  },
+  "viewer": {
+    "module": "viewer/viewer.js",
+    "stylesheet": "viewer/style.css",
+    "icon": "viewer/icon.svg",
+    "accepts": {
+      "your-github-name.soil-samples.v1": "db/schemas/soil-samples.v1.schema.json"
+    }
+  },
+  "app": {
+    "home": "app/index.html"
   }
 }

@@ -1,0 +1,6 @@
+[
+  { "id": "meadow", "name": "Meadow", "ph": 6.4 },
+  { "id": "pine-forest", "name": "Pine forest", "ph": 4.6 },
+  { "id": "riverbank", "name": "Riverbank", "ph": 7.3 },
+  { "id": "vineyard", "name": "Vineyard", "ph": 7.9 }
+]
