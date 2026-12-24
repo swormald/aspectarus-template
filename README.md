@@ -1,7 +1,7 @@
 # Aspectarus template
 
 A small working repo for [Aspectarus](https://swormald.github.io/aspectarus/): a db of soil
-samples, a viewer that shows them, and an app that moves between them by following links. The
+samples, a viewer that shows them, links between them, and an app that adds a filter. The
 [guide](https://github.com/swormald/aspectarus#publish-your-own-repo) explains every part.
 
 1. Click **Use this template** and create a public repo.
@@ -11,7 +11,7 @@ samples, a viewer that shows them, and an app that moves between them by followi
    | Part | What it does |
    |---|---|
    | [`db/`](db/) | Holds the records and their schema |
-   | [`viewer/`](viewer/) | Shows records. `index.html` is a demo |
+   | [`viewer/`](viewer/) | Shows records. `index.html` is a demo, and `preview.jpg` introduces the viewer |
    | [`app/`](app/) | Combines viewers with logic that changes state |
    | [`references.json`](references.json) | Links places, to zoom in and out, step through or swap |
 
@@ -24,15 +24,15 @@ To try it locally, run `npx serve` in this folder and open `/app/` or `/viewer/`
 
 ## Links
 
-Each link in `references.json` goes from one place to another. `self` is this repo. To link other
-repos, name them under `uses` in `manifest.json` and use those names:
+Each link in `references.json` goes from one place to another. `self` is this repo, and `self/bars` is
+its viewer `bars`. To link other repos, name them under `uses` in `manifest.json` and use those names:
 
 ```json
 {
   "id": "vineyard-to-paper",
   "relation": "zoomIn",
-  "from": { "dbs": ["self"], "viewer": "self", "record": "vineyard" },
-  "to": { "dbs": ["papers"], "viewer": "reader", "record": "doi:10.1038/nature08221" }
+  "from": { "dbs": ["self"], "viewer": "self/bars", "record": "vineyard" },
+  "to": { "dbs": ["papers"], "viewer": "reader/reader", "record": "doi:10.1038/nature08221" }
 }
 ```
 
@@ -43,7 +43,8 @@ repos, name them under `uses` in `manifest.json` and use those names:
 | `similarTo` | `similarTo` | To a similar db, viewer or app |
 
 Write the way back as its own link. In `record`, `*` is any record, and `+1` and `-1` are the
-next and previous record in the db. The app shows a button for each link that starts where you are.
+next and previous record in the db. Aspectarus shows a bubble for
+each link that starts where you are, so your code never has to read them.
 
 ## License
 

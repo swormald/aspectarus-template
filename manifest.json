@@ -10,12 +10,15 @@
       "your-github-name.soil-samples.v1": "db/schemas/soil-samples.v1.schema.json"
     }
   },
-  "viewer": {
-    "module": "viewer/viewer.js",
-    "stylesheet": "viewer/style.css",
-    "icon": "viewer/icon.svg",
-    "accepts": {
-      "your-github-name.soil-samples.v1": "db/schemas/soil-samples.v1.schema.json"
+  "viewers": {
+    "bars": {
+      "name": "Bars",
+      "preview": "viewer/preview.jpg",
+      "module": "viewer/viewer.js",
+      "stylesheet": "viewer/style.css",
+      "accepts": {
+        "your-github-name.soil-samples.v1": "db/schemas/soil-samples.v1.schema.json"
+      }
     }
   },
   "app": {

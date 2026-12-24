@@ -2,25 +2,25 @@
   {
     "id": "next-sample",
     "relation": "next",
-    "from": { "dbs": ["self"], "viewer": "self", "record": "*" },
-    "to": { "dbs": ["self"], "viewer": "self", "record": "+1" }
+    "from": { "dbs": ["self"], "viewer": "self/bars", "record": "*" },
+    "to": { "dbs": ["self"], "viewer": "self/bars", "record": "+1" }
   },
   {
     "id": "previous-sample",
     "relation": "previous",
-    "from": { "dbs": ["self"], "viewer": "self", "record": "*" },
-    "to": { "dbs": ["self"], "viewer": "self", "record": "-1" }
+    "from": { "dbs": ["self"], "viewer": "self/bars", "record": "*" },
+    "to": { "dbs": ["self"], "viewer": "self/bars", "record": "-1" }
   },
   {
     "id": "meadow-to-subsoil",
     "relation": "zoomIn",
-    "from": { "dbs": ["self"], "viewer": "self", "record": "meadow" },
-    "to": { "dbs": ["self"], "viewer": "self", "record": "meadow-subsoil" }
+    "from": { "dbs": ["self"], "viewer": "self/bars", "record": "meadow" },
+    "to": { "dbs": ["self"], "viewer": "self/bars", "record": "meadow-subsoil" }
   },
   {
     "id": "subsoil-to-meadow",
     "relation": "zoomOut",
-    "from": { "dbs": ["self"], "viewer": "self", "record": "meadow-subsoil" },
-    "to": { "dbs": ["self"], "viewer": "self", "record": "meadow" }
+    "from": { "dbs": ["self"], "viewer": "self/bars", "record": "meadow-subsoil" },
+    "to": { "dbs": ["self"], "viewer": "self/bars", "record": "meadow" }
   }
 ]
